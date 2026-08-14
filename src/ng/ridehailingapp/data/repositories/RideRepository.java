@@ -1,4 +1,6 @@
 package ng.ridehailingapp.data.repositories;
 
-public interface RideRepository {
+import org.springframework.data.mongodb.repository.MongoRepository;
+
+public interface RideRepository extends MongoRepository<RideRepository, String> {
 }
